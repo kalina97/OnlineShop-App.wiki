@@ -6,9 +6,11 @@
 ## Tema projekta: Online prodavnica
 
 ## Sadrzaj
+***
 
-###  **Slike strukture projekta i Dizajna Baze podataka nalaze se u README.MD**
-### 1. Detaljan opis funkcionalnosti projekta
+
+### 1. Slike strukture projekta i Dizajna Baze podataka 
+### 2. Detaljan opis funkcionalnosti projekta
 
 
 
